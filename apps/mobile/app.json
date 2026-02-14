@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "Flooring Mobile",
+    "slug": "flooring-mobile",
+    "scheme": "flooringmobile",
+    "plugins": ["expo-router"],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
